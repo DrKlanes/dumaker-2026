@@ -285,9 +285,12 @@
 
 /* ── Claim ──────────────────────────────────────────────────────────── */
 .claim {
-	max-width: 668px;
+	/* una línea en desktop (≥ ~1000px); por debajo envuelve en líneas
+	   equilibradas. Cede altura a la franja de cards. */
+	max-width: 100%;
 	text-align: center;
-	font-size: clamp(16px, 1.46vw + 8px, 22px);
+	text-wrap: balance;
+	font-size: clamp(12px, 0.5vw + 8px, 15px);
 	font-weight: 200;
 	letter-spacing: var(--ls-heading);
 	line-height: var(--lh-heading);
